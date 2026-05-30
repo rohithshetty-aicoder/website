@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>0xAILab — 3D Animated Web Presence</title>
+  <meta name="description" content="A futuristic, 3D animated landing page for 0xAILab." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home">
+      <span class="brand-dot"></span>
+      <span>0x<span>AI</span>Lab</span>
+    </a>
+
+    <nav class="desktop-nav">
+      <a href="#features">Features</a>
+      <a href="#projects">Projects</a>
+      <a href="#stack">Stack</a>
+      <a href="#contact">Contact</a>
+      <a class="cta" href="#contact">Start Project</a>
+    </nav>
+
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <aside class="drawer" id="drawer">
+    <a href="#features">Features</a>
+    <a href="#projects">Projects</a>
+    <a href="#stack">Stack</a>
+    <a href="#contact">Contact</a>
+    <a class="drawer-cta" href="#contact">Start Project</a>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <div class="grid"></div>
+        <div class="orb orb-a"></div>
+        <div class="orb orb-b"></div>
+        <div class="orb orb-c"></div>
+      </div>
+
+      <div class="hero-content">
+        <div class="eyebrow">3D ANIMATED · FUTURISTIC · PRIVATE BUILD</div>
+        <h1>
+          Building Apps<br />
+          <span class="muted">That <span class="typed" id="typed"></span></span>
+        </h1>
+        <p class="lead">
+          0xAILab creates lightweight Android products, AI assistant concepts, and polished web portals with a clean black-and-white identity.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">Explore Work</a>
+          <a class="btn secondary" href="#contact">Contact Us</a>
+        </div>
+
+        <div class="floating-shell" aria-hidden="true">
+          <div class="ring ring-1"></div>
+          <div class="ring ring-2"></div>
+          <div class="ring ring-3"></div>
+
+          <div class="phone-card tilt">
+            <div class="phone-header">
+              <span>0xAILab</span>
+              <span>LIVE</span>
+            </div>
+            <div class="phone-body">
+              <div class="mini-panel">
+                <div class="mini-label">ACTIVE BUILDS</div>
+                <div class="mini-title">PDF Reader · Excel Reader · Optimus</div>
+                <div class="progress"><span></span></div>
+              </div>
+              <div class="icon-grid">
+                <div>📄</div><div>📊</div><div>🤖</div><div>🔐</div>
+                <div>⚙️</div><div>🚀</div><div>✨</div><div>🌐</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="badge badge-a">3D Motion</div>
+          <div class="badge badge-b">Private Portal</div>
+        </div>
+      </div>
+
+      <div class="scroll-hint">SCROLL</div>
+    </section>
+
+    <section class="ticker">
+      <div class="ticker-track" id="tickerTrack"></div>
+    </section>
+
+    <section class="stats">
+      <div class="stat tilt reveal"><span data-count="4">0</span><small>Active Projects</small></div>
+      <div class="stat tilt reveal"><span data-count="2">0</span><small>Reader Apps</small></div>
+      <div class="stat tilt reveal"><span data-count="1">0</span><small>AI Assistant</small></div>
+      <div class="stat tilt reveal"><span data-count="100">0</span><small>Custom Builds %</small></div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-head reveal">
+        <p class="label">What I Build</p>
+        <h2>Small Team,<br><span class="muted">Serious Output</span></h2>
+      </div>
+
+      <div class="cards-grid">
+        <article class="card tilt reveal">
+          <div class="card-ico">🚀</div>
+          <h3>High Performance</h3>
+          <p>Fast document viewing, smooth UI, and minimal friction for everyday use.</p>
+          <span>PDF READER</span>
+        </article>
+        <article class="card tilt reveal">
+          <div class="card-ico">🤖</div>
+          <h3>AI-First Design</h3>
+          <p>Interfaces built for smart workflows, voice-first concepts, and modern productivity.</p>
+          <span>OPTIMUS</span>
+        </article>
+        <article class="card tilt reveal">
+          <div class="card-ico">🔒</div>
+          <h3>Private by Default</h3>
+          <p>A polished portal with control, security, and a premium futuristic atmosphere.</p>
+          <span>PRIVATE PORTAL</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section alt" id="projects">
+      <div class="section-head reveal">
+        <p class="label">Current Projects</p>
+        <h2>Built for<br><span class="muted">Real Work</span></h2>
+      </div>
+
+      <div class="projects">
+        <div class="project-stage">
+          <div class="project-orbit orbit-1"></div>
+          <div class="project-orbit orbit-2"></div>
+          <div class="project-device tilt reveal">
+            <div class="device-notch"></div>
+            <div class="device-screen">
+              <div class="device-top">
+                <span>0xAILab</span><span>Online</span>
+              </div>
+              <div class="device-panel">
+                <p>Build queue</p>
+                <strong>PDF Reader, Excel Reader, Optimus</strong>
+                <div class="progress"><span></span></div>
+              </div>
+              <div class="device-grid">
+                <div>📄</div><div>📊</div><div>🤖</div><div>⚙️</div>
+                <div>🔐</div><div>🚀</div><div>🌍</div><div>✨</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-copy">
+          <p class="label reveal">Portfolio</p>
+          <h3 class="reveal">Design that feels cinematic, sharp, and premium.</h3>
+          <p class="reveal">
+            The page combines 3D depth, floating glass surfaces, responsive layouts, and subtle motion to create a futuristic one-page experience.
+          </p>
+
+          <div class="stack-list">
+            <div class="stack-item reveal"><span>📄</span><div><h4>PDF Reader</h4><p>Fast open, search, and clean reading flow.</p></div></div>
+            <div class="stack-item reveal"><span>📊</span><div><h4>Excel Reader</h4><p>Simple spreadsheet navigation and viewing.</p></div></div>
+            <div class="stack-item reveal"><span>🤖</span><div><h4>Optimus</h4><p>AI assistant concept with premium UI motion.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="stack">
+      <div class="section-head reveal">
+        <p class="label">Tech Stack</p>
+        <h2>Powered By<br><span class="muted">Best-In-Class Tools</span></h2>
+      </div>
+
+      <div class="tech-grid">
+        <div class="tech reveal tilt">Android</div>
+        <div class="tech reveal tilt">Kotlin</div>
+        <div class="tech reveal tilt">Jetpack Compose</div>
+        <div class="tech reveal tilt">Firebase</div>
+        <div class="tech reveal tilt">Gemini AI</div>
+        <div class="tech reveal tilt">Play Console</div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="section-head reveal">
+        <p class="label">How It Feels</p>
+        <h2>Motion,<br><span class="muted">Depth, and Glow</span></h2>
+      </div>
+
+      <div class="process-grid">
+        <div class="process reveal tilt"><span>01</span><h3>Discover</h3><p>Understand the product, audience, and the goal.</p></div>
+        <div class="process reveal tilt"><span>02</span><h3>Design</h3><p>Build the look with clean layouts and 3D depth.</p></div>
+        <div class="process reveal tilt"><span>03</span><h3>Develop</h3><p>Convert the visuals into modular HTML, CSS, and JS.</p></div>
+        <div class="process reveal tilt"><span>04</span><h3>Launch</h3><p>Ship a responsive, polished, and maintainable site.</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="section-head reveal">
+        <p class="label">Get In Touch</p>
+        <h2>Let’s Build<br><span class="muted">Something Great</span></h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-list">
+          <a class="contact-item reveal tilt" href="mailto:0xailab.in@gmail.com">
+            <span>✉️</span><div><strong>Email</strong><p>0xailab.in@gmail.com</p></div>
+          </a>
+          <a class="contact-item reveal tilt" href="https://x.com/0xailab" target="_blank" rel="noreferrer">
+            <span>𝕏</span><div><strong>X</strong><p>@0xailab</p></div>
+          </a>
+          <div class="contact-item reveal tilt">
+            <span>⚡</span><div><strong>Developer</strong><p>0xAILab</p></div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal tilt" id="contactForm">
+          <div class="row">
+            <input type="text" id="name" placeholder="Your name" required />
+            <input type="email" id="email" placeholder="Your email" required />
+          </div>
+          <select id="type">
+            <option value="">Project type</option>
+            <option>New App Development</option>
+            <option>App Redesign</option>
+            <option>AI Integration</option>
+            <option>Web Portal</option>
+          </select>
+          <textarea id="message" placeholder="Tell us about your project" required></textarea>
+          <button type="submit" class="btn primary wide">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast-wrap" id="toastWrap"></div>
+  <script src="script.js"></script>
+</body>
+</html>
